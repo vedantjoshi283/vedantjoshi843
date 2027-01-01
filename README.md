@@ -86,4 +86,5 @@ I am a beginner Data Analytics learner passionate about exploring data, discover
 - Data Visualization
 - Business Insights
 
-🔗 [View My Sales Data Analysis Project](https://github.com/vedantjoshi843/sales-data-analysis)
+🔗 [View My Sales Data Analysis Project]
+https://github.com/vedantjoshi283/sales-data-analysis-.git
