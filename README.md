@@ -1,5 +1,5 @@
 
-# 👋 Hi, I'm Vedant Joshi
+# 👋 Hi, I'm Vedant@ Joshi
 
 ### 📊 Aspiring Data Analyst | Data Analytics Enthusiast
 
