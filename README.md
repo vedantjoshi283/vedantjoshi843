@@ -74,3 +74,16 @@ I am a beginner Data Analytics learner passionate about exploring data, discover
 | Power BI | Learning |
 | Data Visualization | Learning |
 
+
+## 🚀 Featured Data Analytics Project
+
+### 📊 Sales Data Analysis
+
+**Technologies:** Python | Pandas | Matplotlib
+
+- Product-wise Sales Analysis
+- Revenue Calculation
+- Data Visualization
+- Business Insights
+
+🔗 [View My Sales Data Analysis Project](https://github.com/vedantjoshi843/sales-data-analysis)
